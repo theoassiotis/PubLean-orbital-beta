@@ -6,7 +6,7 @@
       "type": "path",
       "dir": "../..",
       "copy": false,
-      "name": "lean-orbital-beta",
+      "name": "«lean-orbital-beta»",
       "scope": "",
       "inherited": false,
       "manifestFile": "lake-manifest.json",
