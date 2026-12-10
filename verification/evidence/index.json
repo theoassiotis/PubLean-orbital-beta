@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "date": "2026-12-05",
+  "records": [
+    {
+      "public": "verification/evidence/historical-comparator-default.log",
+      "raw_sha256": "d5e42798fac7f77e6437aa7792349615a1bdf3e9cc921390cfc594ba13606724",
+      "public_sha256": "a81040cd308cbeb3c039f8ea42d4dd2c67e5f217ae481addca55665fc84dab31",
+      "transformation": "Removed first command line containing local mounts. Remaining output verbatim."
+    },
+    {
+      "public": "verification/evidence/historical-comparator-paranoid.log",
+      "raw_sha256": "bf4135e8cd82844c02b5176ab255986aff5228ecaa8a243d6aeec3053986a573",
+      "public_sha256": "be1a10b97a5fac7d2d089e62867be4fb2243459de0952af242ab091b27d91c2b",
+      "transformation": "Removed first command line containing local mounts. Remaining output verbatim."
+    },
+    {
+      "public": "verification/evidence/historical-solution-axioms.log",
+      "raw_sha256": "e5a46858fed8434a1a1e5254618516b6a4b30cedcdaf15d46298ca7b8e5afc20",
+      "public_sha256": "0c5e952f7dcddc0b9fc9fd367e14a80e031fcfdbc55458069bc71a839642d1e9",
+      "transformation": "Removed command containing local output path."
+    }
+  ],
+  "binding": "Executable-token digests in lean-sources.json match the corresponding mathematical inputs of the historical run. Configurations have identical JSON values. Package path configuration and the new verification entry points have no fresh compiled evidence."
+}

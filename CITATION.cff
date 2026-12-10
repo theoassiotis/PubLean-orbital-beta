@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite the mathematical paper when using this formalisation."
+type: software
+license: Apache-2.0
+title: "The boundary of the orbital beta process: Lean formalisation"
+authors:
+  - family-names: Assiotis
+    given-names: Theodoros
+  - family-names: Najnudel
+    given-names: Joseph
+preferred-citation:
+  type: article
+  title: "The boundary of the orbital beta process"
+  authors:
+    - family-names: Assiotis
+      given-names: Theodoros
+    - family-names: Najnudel
+      given-names: Joseph
+  year: 2020
+  url: "https://arxiv.org/abs/1905.08684v2"

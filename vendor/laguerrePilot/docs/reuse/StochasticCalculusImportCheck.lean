@@ -1,0 +1,24 @@
+import LaguerreEvolution.Internal.ScalarItoFormula
+import LaguerreEvolution.Internal.ContinuousVectorItoFormula
+import LaguerreEvolution.Internal.ClosedExitStoppingApproximation
+
+#check @LaguerreGeneral.Internal.itoTerminalIsometry
+#print axioms LaguerreGeneral.Internal.itoTerminalIsometry
+#check @LaguerreGeneral.Internal.itoTerminalIsometry_energy
+#print axioms LaguerreGeneral.Internal.itoTerminalIsometry_energy
+#check @LaguerreGeneral.Internal.exists_global_locally_bounded_ito
+#print axioms LaguerreGeneral.Internal.exists_global_locally_bounded_ito
+#check @LaguerreGeneral.Internal.global_locally_bounded_ito_moments
+#print axioms LaguerreGeneral.Internal.global_locally_bounded_ito_moments
+#check @LaguerreGeneral.Internal.continuousLocalIto_spec
+#print axioms LaguerreGeneral.Internal.continuousLocalIto_spec
+#check @LaguerreGeneral.Internal.continuousLocalIto_prefix_bounded_agreement
+#print axioms LaguerreGeneral.Internal.continuousLocalIto_prefix_bounded_agreement
+#check @LaguerreGeneral.Internal.scalar_ito_C2_continuous
+#print axioms LaguerreGeneral.Internal.scalar_ito_C2_continuous
+#check @LaguerreGeneral.Internal.vector_ito_C2_bounded_continuous
+#print axioms LaguerreGeneral.Internal.vector_ito_C2_bounded_continuous
+#check @LaguerreGeneral.Internal.bounded_ito_versions_prefix_locality_continuous
+#print axioms LaguerreGeneral.Internal.bounded_ito_versions_prefix_locality_continuous
+#check @LaguerreGeneral.Internal.continuous_martingale_closed_exit_mean
+#print axioms LaguerreGeneral.Internal.continuous_martingale_closed_exit_mean

@@ -1,0 +1,11 @@
+import Solution
+
+#print axioms OrbitalBetaComparator.theorem113
+#print axioms OrbitalBetaComparator.theorem116
+#print axioms OrbitalBetaComparator.theorem36
+#print axioms OrbitalBetaComparator.mainResults
+'OrbitalBetaComparator.theorem113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
+Exit status: 0

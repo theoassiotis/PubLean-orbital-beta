@@ -1,0 +1,76 @@
+{
+  "schema": 1,
+  "paper": {
+    "title": "The boundary of the orbital beta process",
+    "arxiv": "1905.08684v2",
+    "date": "2020-08-20",
+    "url": "https://arxiv.org/pdf/1905.08684v2"
+  },
+  "mathematical_source_sha256": "e109cc4ee8c8438676f80861578cf1f4c3cebfbdb47a6a489cdeacd1219ec296",
+  "lean": "leanprover/lean4:v4.35.0",
+  "external_packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    }
+  ],
+  "local_packages": [
+    {
+      "name": "laguerrePilot",
+      "path": "vendor/laguerrePilot"
+    },
+    {
+      "name": "matrixBougerol",
+      "path": "vendor/matrixBougerol"
+    },
+    {
+      "name": "cauchyMoments",
+      "path": "vendor/cauchyMoments"
+    }
+  ],
+  "additional_project": {
+    "path": "vendor/randomEntire",
+    "receiving_toolchain": "leanprover/lean4:v4.35.0"
+  }
+}

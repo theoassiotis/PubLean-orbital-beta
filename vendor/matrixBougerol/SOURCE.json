@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "mathematical_source_sha256": "e4abbe64905b639d91eca0bc41324ffda3e74d845b40de42358faf21a215beac",
+  "source_files": 295,
+  "changes": "Documentation comments and local dependency configuration."
+}

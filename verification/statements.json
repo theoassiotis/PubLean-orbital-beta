@@ -1,0 +1,39 @@
+{
+  "schema": 1,
+  "statements": [
+    {
+      "declaration": "OrbitalBetaComparator.theorem113",
+      "production_declaration": "OrbitalBeta.theorem113",
+      "type": "∀ θ : Theta,\n    (∃! K : Links, IsDixonAnderson θ K) ∧\n    ∃ (K : Links) (pure : Omega → Law), IsDixonAnderson θ K ∧\n    ((∀ (ω : Omega), Extremal K (pure ω)) ∧\n     Function.Injective pure ∧\n     (∀ (M : Law), Extremal K M → ∃ ω, pure ω = M) ∧\n     (∀ (ω : Omega), IIDDiagonal θ ω (pure ω)) ∧\n     match θ with\n     | .finite t => ∀ (ω : Omega),\n         CharacteristicProductsConverge t ω ∧ GammaSeriesConverge t ω ∧\n         ∀ (n : ℕ), Measure.map (fun a => diagonal a n) (pure ω : Measure Array) =\n           finiteDiagonalLaw t ω\n     | .infinity => ∀ (ω : Omega), DeterministicBoundary ω (pure ω))",
+      "proof_status": "proved",
+      "external_hypotheses": [],
+      "type_token_sha256": "a3ee6f203057733bb378e4b2d2ef10f94f39b951223fadc389fcd9212671e8b8"
+    },
+    {
+      "declaration": "OrbitalBetaComparator.theorem116",
+      "production_declaration": "OrbitalBeta.theorem116",
+      "type": "OmegaBorelCompatibility ∧ ∀ θ : Theta,\n    ∃ (K : Links) (pure : Omega → Law),\n      IsDixonAnderson θ K ∧\n      ((∀ (ω : Omega), Extremal K (pure ω)) ∧\n       Function.Injective pure ∧\n       (∀ (M : Law), Extremal K M → ∃ ω, pure ω = M) ∧\n       (∀ (ω : Omega), IIDDiagonal θ ω (pure ω)) ∧\n       match θ with\n       | .finite t => ∀ (ω : Omega),\n           CharacteristicProductsConverge t ω ∧ GammaSeriesConverge t ω ∧\n           ∀ (n : ℕ), Measure.map (fun a => diagonal a n) (pure ω : Measure Array) =\n             finiteDiagonalLaw t ω\n       | .infinity => ∀ (ω : Omega), DeterministicBoundary ω (pure ω)) ∧\n      ∃! mix : ProbabilityMeasure Omega → Law,\n        (∀ (E : Set Array), MeasurableSet E →\n          Measurable (fun ω => (pure ω : Measure Array) E)) ∧\n        (∀ (ν : ProbabilityMeasure Omega), Coherent K (mix ν) ∧\n          ∀ (E : Set Array), MeasurableSet E →\n            (mix ν : Measure Array) E = ∫⁻ ω, (pure ω : Measure Array) E ∂(ν : Measure Omega)) ∧\n        Function.Injective mix ∧\n        (∀ (M : Law), Coherent K M → ∃ ν, mix ν = M)",
+      "proof_status": "proved",
+      "external_hypotheses": [],
+      "type_token_sha256": "6d8fabb7fa7eac8bf7d2231e7c4c2e7e4be7fe6b943d1bc79a86957d6918f5b6"
+    },
+    {
+      "declaration": "OrbitalBetaComparator.theorem36",
+      "production_declaration": "OrbitalBeta.theorem36",
+      "type": "∀ θ : Theta, ∃ (K : Links) (pure : Omega → Law)\n    (mix : ProbabilityMeasure Omega → Law),\n    IsDixonAnderson θ K ∧\n    ((∀ (ω : Omega), Extremal K (pure ω)) ∧\n     Function.Injective pure ∧\n     (∀ (M : Law), Extremal K M → ∃ ω, pure ω = M) ∧\n     (∀ (ω : Omega), IIDDiagonal θ ω (pure ω)) ∧\n     match θ with\n     | .finite t => ∀ (ω : Omega),\n         CharacteristicProductsConverge t ω ∧ GammaSeriesConverge t ω ∧\n         ∀ (n : ℕ), Measure.map (fun a => diagonal a n) (pure ω : Measure Array) =\n           finiteDiagonalLaw t ω\n     | .infinity => ∀ (ω : Omega), DeterministicBoundary ω (pure ω)) ∧\n    ((∀ (E : Set Array), MeasurableSet E →\n       Measurable (fun ω => (pure ω : Measure Array) E)) ∧\n     (∀ (ν : ProbabilityMeasure Omega), Coherent K (mix ν) ∧\n       ∀ (E : Set Array), MeasurableSet E →\n         (mix ν : Measure Array) E = ∫⁻ ω, (pure ω : Measure Array) E ∂(ν : Measure Omega)) ∧\n     Function.Injective mix ∧\n     (∀ (M : Law), Coherent K M → ∃ ν, mix ν = M)) ∧\n    (∃ limit : Array → Omega, Measurable limit ∧\n     (∀ (ω : Omega), ∀ᵐ a ∂(pure ω : Measure Array), OVLimit a ω) ∧\n     ∀ (ν : ProbabilityMeasure Omega),\n       (∀ᵐ a ∂(mix ν : Measure Array), OVLimit a (limit a)) ∧\n       Measure.map limit (mix ν : Measure Array) = (ν : Measure Omega))",
+      "proof_status": "proved",
+      "external_hypotheses": [],
+      "type_token_sha256": "f6ba145fb632102b66ee545987f36028b6cf3bab55cb0febcdf4e7ce6b7fa711"
+    },
+    {
+      "declaration": "OrbitalBetaComparator.mainResults",
+      "production_declaration": "OrbitalBeta.mainResults",
+      "type": "OmegaBorelCompatibility ∧\n  ∀ θ : Theta,\n    (∃! K : Links, IsDixonAnderson θ K) ∧\n    ∃ (K : Links) (pure : Omega → Law) (mix : ProbabilityMeasure Omega → Law),\n      IsDixonAnderson θ K ∧\n      ((∀ (ω : Omega), Extremal K (pure ω)) ∧\n       Function.Injective pure ∧\n       (∀ (M : Law), Extremal K M → ∃ ω, pure ω = M) ∧\n       (∀ (ω : Omega), IIDDiagonal θ ω (pure ω)) ∧\n       match θ with\n       | .finite t => ∀ (ω : Omega),\n           CharacteristicProductsConverge t ω ∧ GammaSeriesConverge t ω ∧\n           ∀ (n : ℕ), Measure.map (fun a => diagonal a n) (pure ω : Measure Array) =\n             finiteDiagonalLaw t ω\n       | .infinity => ∀ (ω : Omega), DeterministicBoundary ω (pure ω)) ∧\n      ((∀ (E : Set Array), MeasurableSet E →\n         Measurable (fun ω => (pure ω : Measure Array) E)) ∧\n       (∀ (ν : ProbabilityMeasure Omega), Coherent K (mix ν) ∧\n         ∀ (E : Set Array), MeasurableSet E →\n           (mix ν : Measure Array) E = ∫⁻ ω, (pure ω : Measure Array) E ∂(ν : Measure Omega)) ∧\n       Function.Injective mix ∧\n       (∀ (M : Law), Coherent K M → ∃ ν, mix ν = M)) ∧\n      (∃ limit : Array → Omega, Measurable limit ∧\n       (∀ (ω : Omega), ∀ᵐ a ∂(pure ω : Measure Array), OVLimit a ω) ∧\n       ∀ (ν : ProbabilityMeasure Omega),\n         (∀ᵐ a ∂(mix ν : Measure Array), OVLimit a (limit a)) ∧\n         Measure.map limit (mix ν : Measure Array) = (ν : Measure Omega)) ∧\n      ∀ mix' : ProbabilityMeasure Omega → Law,\n        ((∀ (E : Set Array), MeasurableSet E →\n           Measurable (fun ω => (pure ω : Measure Array) E)) ∧\n         (∀ (ν : ProbabilityMeasure Omega), Coherent K (mix' ν) ∧\n           ∀ (E : Set Array), MeasurableSet E →\n             (mix' ν : Measure Array) E = ∫⁻ ω, (pure ω : Measure Array) E ∂(ν : Measure Omega)) ∧\n         Function.Injective mix' ∧\n         (∀ (M : Law), Coherent K M → ∃ ν, mix' ν = M)) → mix' = mix",
+      "proof_status": "proved",
+      "external_hypotheses": [],
+      "type_token_sha256": "61b6bd30236f1a4ee342156a9167502d6475dd4cee1c572841b5a375a39e3fb6"
+    }
+  ],
+  "definitions_module": "OrbitalBeta.Draft.Definitions",
+  "definitions_executable_token_sha256": "da8216456798dc4f4a7a614912b4f931db6d6804104135318b3227925012db51"
+}
