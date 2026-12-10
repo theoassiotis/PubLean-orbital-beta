@@ -1,0 +1,8 @@
+'OrbitalBetaComparator.theorem113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]

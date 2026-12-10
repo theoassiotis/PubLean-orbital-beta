@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "records": [
+    {
+      "file": "root-build.log",
+      "original_sha256": "3ed698f5ea5dcaad88b1a69a0a5638e93098af8ad2c3b43e98247c542827482b",
+      "sha256": "3ed698f5ea5dcaad88b1a69a0a5638e93098af8ad2c3b43e98247c542827482b",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "solution-build.log",
+      "original_sha256": "9d494c6dcb7614df9a2733928966bb5c4e39ebfa5b077c91918ce2e6150bc3af",
+      "sha256": "9d494c6dcb7614df9a2733928966bb5c4e39ebfa5b077c91918ce2e6150bc3af",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "root-checks.log",
+      "original_sha256": "5f2a6e25d0a60757faa517898c9a86cd7fe0bb1dd9c4f987c869ac94059bbeb9",
+      "sha256": "5f2a6e25d0a60757faa517898c9a86cd7fe0bb1dd9c4f987c869ac94059bbeb9",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "contracts.log",
+      "original_sha256": "7733ffedef7785bda5b87bb08627d777c5a1ed477d4dff08c9b87d26739bbc62",
+      "sha256": "7733ffedef7785bda5b87bb08627d777c5a1ed477d4dff08c9b87d26739bbc62",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "application-build.log",
+      "original_sha256": "edb4da0b7fd82a14447a33e00143fcb2088e5d5b32a894df58b9d06c790815fb",
+      "sha256": "edb4da0b7fd82a14447a33e00143fcb2088e5d5b32a894df58b9d06c790815fb",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "application-lockfile-failure.log",
+      "original_sha256": "c4cbd33e79d99ff26b2b6fcbf81ab79d5b73b6596bade7a7f874412d8c4e88b3",
+      "sha256": "560085743fd2e74319bffe7dec92f2d17d7f78861cc52630ad322e445945c227",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    },
+    {
+      "file": "inventory-setup-failure.log",
+      "original_sha256": "48d160d3bf98762fa0f4ceee9890e1627a89edcf654369349eb252eaebba1f6a",
+      "sha256": "48d160d3bf98762fa0f4ceee9890e1627a89edcf654369349eb252eaebba1f6a",
+      "normalization": "Absolute checkout prefix replaced with <checkout>; diagnostic output otherwise preserved."
+    }
+  ]
+}

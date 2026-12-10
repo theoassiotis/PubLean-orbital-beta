@@ -1,0 +1,24 @@
+PASS: 1340 files, 1292 Lean token contracts, import closure, local dependencies, exact public pins and four isolated challenge placeholders.
+build	0
+ Classical.choice,
+ Quot.sound]
+info: OrbitalBeta/Audit/MainResultsAudit.lean:270:0: 'OrbitalBeta.Foundations.integral_squareGap_weightedRootKernel_le' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+info: OrbitalBeta/Audit/MainResultsAudit.lean:271:0: 'OrbitalBeta.Foundations.integral_squareGap_dixonAnderson_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: OrbitalBeta/Audit/MainResultsAudit.lean:272:0: 'OrbitalBeta.Foundations.integrable_squareGap_dixonAnderson' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (4436 jobs).
+solutions	0
+Build completed successfully (4364 jobs).
+contracts	0
+'OrbitalBetaComparator.theorem113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.theorem36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBetaComparator.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem113' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem116' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.theorem36' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OrbitalBeta.mainResults' depends on axioms: [propext, Classical.choice, Quot.sound]
+axioms	0
+PASS: 1340 files, 1292 Lean token contracts, import closure, local dependencies, exact public pins and four isolated challenge placeholders.
+PASS: all four Solution axiom reports meet the allowlist.

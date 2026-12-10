@@ -52,9 +52,54 @@ availability; it does not establish compilation of the adapted path configuratio
 The file inventory, hashes, documentation links, shell syntax and content
 checks passed during preparation on 6 December 2026.
 
-The new `verification/Check.lean` applications and adapted entry scripts have
-not been elaborated or executed against this packaged snapshot. No fresh clean
-build, proof export, Comparator run or standalone kernel replay was performed
-during packaging. The historical evidence binds executable mathematical content;
-the new local dependency arrangement requires a clean build before a fresh
-package-level build claim can be made.
+The source-package checks above were performed on 6 December. The fresh
+compilation below additionally validates the bundled dependency arrangement and
+`verification/Check.lean`. The historical Comparator and kernel results remain
+separate proof checks.
+
+
+## Fresh checkout compilation — 10 December 2026
+
+The tested release source is `3034118c2d65fb0e4aee12fb8f87d88bbfbaf8dc`.
+The isolated checkout began at `3405625e2cb6ae9e38766953e67320154e82c755`,
+where all 334 root modules were compiled freshly. The application lockfile was
+then corrected to encode the unchanged hyphenated root package name as the
+quoted Lean name `«lean-orbital-beta»`. The documented verification script was
+rerun successfully at the tested source above. All mathematical source and
+public dependency revisions are identical between these two commits.
+
+The environment was Linux x86-64, Lean 4.35.0 (commit
+`eb6cafb7290e8bd5f2937522d8d804f58f02bafc`), Lake 5.0.0-src+eb6cafb and
+Python 3.12.14, with three Lean threads. Exact-revision public package source
+and build caches were used. Root and bundled companion code had no preseeded
+build artifacts. All required companion input came from the bundled source.
+
+| Command or check | Outcome |
+| --- | --- |
+| `lake exe cache get` | Timed out at 45 seconds, exit 124, after HTTP 403 responses. Matching pinned public cache inputs were available locally. |
+| `bash scripts/verify.sh` | Exit 0. Root build completed 4,436 jobs; Solution built successfully. Full-type contract applications elaborated and the axiom policy passed. |
+| `lake -d vendor/randomEntire build` | Exit 0 after the lockfile correction. Completed 4,569 jobs and freshly compiled all 116 application modules. |
+| Owned-source compilation | All 334 root and 116 application modules compiled freshly. No compiler errors or warnings. Required companion modules also compiled from source. |
+| Main declaration axioms | Eight reports for the four production exports and four Solution exports use exactly `propext`, `Classical.choice` and `Quot.sound`. |
+
+An initial inventory invocation rejected an auxiliary local file, exit 1.
+After that file was moved outside the source tree, the inventory passed. The
+first application invocation exited 1 while reading the lockfile's unquoted
+hyphenated package name. Its corrected spelling changes the identifier
+encoding only. The dependency revisions, toolchain, definitions and proofs
+are preserved.
+
+The test commands, statuses, dependency and input hashes are recorded in
+[the compilation summary](verification/evidence/clean-build-20261210/summary.json)
+and [input binding](verification/evidence/clean-build-20261210/inputs.json).
+Supporting [root build](verification/evidence/clean-build-20261210/root-build.log),
+[application build](verification/evidence/clean-build-20261210/application-build.log)
+and [contract/axiom](verification/evidence/clean-build-20261210/contracts.log)
+logs are included. Absolute checkout prefixes in the new log copies are
+normalized to `<checkout>`; their original and normalized hashes are listed
+in [the log index](verification/evidence/clean-build-20261210/logs.json).
+
+No new Comparator, proof-export or independent-kernel replay was run.
+Compilation establishes acceptance of these sources and interfaces in the
+pinned environment. The mathematical correspondence and scope qualifications
+remain those in CORRESPONDENCE.md and CORRECTIONS.md.

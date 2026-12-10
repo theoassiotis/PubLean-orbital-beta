@@ -1,0 +1,69 @@
+{
+  "schema": 1,
+  "source_commit": "3034118c2d65fb0e4aee12fb8f87d88bbfbaf8dc",
+  "public_packages": [
+    {
+      "name": "mathlib",
+      "url": "https://github.com/leanprover-community/mathlib4.git",
+      "rev": "56a005855ea17e0b0958f73ec801ae140b0a1679"
+    },
+    {
+      "name": "plausible",
+      "url": "https://github.com/leanprover-community/plausible",
+      "rev": "dfa4f38190d07c37e315953e08b90fe2d95b3c24"
+    },
+    {
+      "name": "LeanSearchClient",
+      "url": "https://github.com/leanprover-community/LeanSearchClient",
+      "rev": "d6b4c7be5be75ec4917c873ac50c756dc1436372"
+    },
+    {
+      "name": "importGraph",
+      "url": "https://github.com/leanprover-community/import-graph",
+      "rev": "a41f0e9a4dea23188ea9cc1c41ac9f8bbafe0b93"
+    },
+    {
+      "name": "proofwidgets",
+      "url": "https://github.com/leanprover-community/ProofWidgets4",
+      "rev": "df72b022e558978a1c50264cfc4d7fec86fa8e04"
+    },
+    {
+      "name": "aesop",
+      "url": "https://github.com/leanprover-community/aesop",
+      "rev": "4a174c490d8707121c4a9290800489f105d85e07"
+    },
+    {
+      "name": "Qq",
+      "url": "https://github.com/leanprover-community/quote4",
+      "rev": "dce0ad79c486cb1fb504af04f953c3466b0c6db8"
+    },
+    {
+      "name": "batteries",
+      "url": "https://github.com/leanprover-community/batteries",
+      "rev": "66e469188fe07963e5cf666c7d4433f45b8131c5"
+    },
+    {
+      "name": "Cli",
+      "url": "https://github.com/leanprover/lean4-cli",
+      "rev": "c24fe6078c630e89b489bffe59b3e20ac30d12c8"
+    }
+  ],
+  "files_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lakefile.toml": "28030f7da0055345a2a3ed6d7f533b959a3535e0598d8dc3339b6eb48bce64f0",
+    "lake-manifest.json": "4c7c0d9a4e51b8b14a9b74b393cffdfa0d6e346e869c7a0034511fcf3810c673",
+    "vendor/randomEntire/lakefile.toml": "4097c076f84a85097d4e62b1c9b0b87d0817497c1d606a15d2955308cb9d8291",
+    "vendor/randomEntire/lake-manifest.json": "7a4aa7bbd20892869e9846fc64c943eda123b640f8b400e5ff441e02e3df7146",
+    "verification/source.json": "676772ac8547ea0222be7fed6a171611559c624c6c1ab3e2d87c3a29af9d64f2",
+    "verification/statements.json": "e24d6d659aadc851aad8e4d78e8b5bfbd5b59d6e810bb2100ff02b2b929559dd",
+    "verification/lean-sources.json": "08bc45a8f01b35c778213b06892760a182d2e4abf9caac8ad3926ea4aa59945e",
+    "comparators/Challenge.lean": "47672322d868dcb089b9b204e0fd34d8edb06097831ec60b6d396d1b0f650fea",
+    "comparators/Solution.lean": "35631024d1296151d0b0715b793665dd0d21493cc5f05bbf05996347ce5122e6",
+    "comparators/comparator.json": "b99a4b7bb5326de4409d6affd608897c97c4e3d141423b592bb658522230dd08",
+    "comparators/lean4lean.json": "824f5d3b48d1477d3779cc83996e0bd3611f37a45cf2fedd6b7ecba069bdf01b",
+    "verification/Check.lean": "579a52d56ade11c20ea12a51099c13a843c1e6ba16d206cedae2fa593a3d2223",
+    "scripts/verify.sh": "9e1ecfd7dfd4dac2fb26ce060f64a2f2155de7dc3617b72e99554600a21f7b4e"
+  },
+  "mathematical_source_sha256": "e109cc4ee8c8438676f80861578cf1f4c3cebfbdb47a6a489cdeacd1219ec296",
+  "historical_evidence_preserved": true
+}
